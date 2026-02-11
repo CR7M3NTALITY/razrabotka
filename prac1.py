@@ -7,7 +7,7 @@ while (i < n):
 	arr.append(tmp)
 	i += 1
 	
-print("Array:")
+print("Массив:")
 i = 0
 while (i < n):
 	print(arr[i], end = " ")
